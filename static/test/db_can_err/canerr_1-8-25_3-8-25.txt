@@ -1,0 +1,38 @@
+Auto-Manual
+
+1,Cancel (mod11),1,Canceled by customer,2
+
+2,Cancel (mod12),1,Canceled by customer,9
+
+3,Cancel (mod14),1,Canceled by customer,2
+
+4,Cancel (mod19),1,Canceled by customer,1
+
+5,Error (mod1),1,Insufficient funds,2
+
+6,Error (mod12),1,Failed,131
+
+7,Error (mod12),1,Insufficient funds,4
+
+8,Error (mod13),1,Insufficient funds,17
+
+9,Error (mod14),1,Insufficient funds,32
+
+10,Error (mod17),1,Insufficient funds,1
+
+11,Error (mod19),1,Insufficient funds,1
+
+12,Error (mod20),1,Failed,5
+
+13,Error (mod24),1,Failed,2
+
+
+ 
+Manual
+
+13,Cancel (mmops),1,Canceled by customer,19
+
+14,Cancel (mmops),1,Duplicate,1
+
+
+ 

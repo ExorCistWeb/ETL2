@@ -1,0 +1,74 @@
+Auto-Manual
+
+1,Cancel (mod11),1,Canceled by customer,56
+
+2,Cancel (mod11),1,Duplicate,3
+
+3,Cancel (mod12),1,Canceled by customer,113
+
+4,Cancel (mod12),1,Duplicate,1
+
+5,Cancel (mod12),1,Transfers disabled,1
+
+6,Cancel (mod13),1,Canceled by customer,6
+
+7,Cancel (mod14),1,Canceled by customer,8
+
+8,Cancel (mod16),1,Canceled by customer,1
+
+9,Cancel (mod17),1,Canceled by customer,13
+
+10,Cancel (mod19),1,Canceled by customer,20
+
+11,Cancel (mod20),1,Canceled by customer,5
+
+12,Cancel (mod24),1,Canceled by customer,1
+
+13,Cancel (mod25),1,Canceled by customer,9
+
+14,Error (mod1),1,Insufficient funds,1
+
+15,Error (mod11),1,Failed,45
+
+16,Error (mod11),1,Insufficient funds,26
+
+17,Error (mod11),1,No wl,1
+
+18,Error (mod11),1,Other reason,2
+
+19,Error (mod12),1,Failed,1127
+
+20,Error (mod12),1,Insufficient funds,26
+
+21,Error (mod13),1,Insufficient funds,487
+
+22,Error (mod14),1,Insufficient funds,195
+
+23,Error (mod17),1,Insufficient funds,438
+
+24,Error (mod19),1,Insufficient funds,114
+
+25,Error (mod19),1,Other reason,4
+
+26,Error (mod20),1,Failed,29
+
+27,Error (mod20),1,Insufficient funds,1
+
+28,Error (mod20),1,Other reason,1
+
+29,Error (mod24),1,Failed,11
+
+
+ 
+Manual
+
+20,Cancel (mmops),1,Canceled by customer,172
+
+21,Cancel (mmops),1,Duplicate,1
+
+22,Cancel (custom),1,Canceled by customer,5
+
+23,Error (mmops),1,Other reason,1
+
+
+ 

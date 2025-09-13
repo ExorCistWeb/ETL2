@@ -1,0 +1,102 @@
+Auto-Manual
+
+1,Cancel (mod11),1,Canceled by customer,23
+
+2,Cancel (mod11),1,Duplicate,3
+
+3,Cancel (mod11 stv),1,Canceled by customer,33
+
+4,Cancel (mod12),1,Canceled by customer,4
+
+5,Cancel (mod12 stv),1,Canceled by customer,109
+
+6,Cancel (mod12 stv),1,Duplicate,1
+
+7,Cancel (mod12 stv),1,Transfers disabled,1
+
+8,Cancel (mod13 stv),1,Canceled by customer,6
+
+9,Cancel (mod14 stv),1,Canceled by customer,8
+
+10,Cancel (mod16 stv),1,Canceled by customer,1
+
+11,Cancel (mod17),1,Canceled by customer,9
+
+12,Cancel (mod17 stv),1,Canceled by customer,4
+
+13,Cancel (mod19),1,Canceled by customer,5
+
+14,Cancel (mod19 stv),1,Canceled by customer,15
+
+15,Cancel (mod20 stv),1,Canceled by customer,5
+
+16,Cancel (mod24 stv),1,Canceled by customer,1
+
+17,Cancel (mod25 stv),1,Canceled by customer,9
+
+18,Error (mod1 stv),1,Insufficient funds,1
+
+19,Error (mod11),1,Failed,6
+
+20,Error (mod11),1,Insufficient funds,14
+
+21,Error (mod11),1,No wl,1
+
+22,Error (mod11),1,Other reason,1
+
+23,Error (mod11 stv),1,Failed,39
+
+24,Error (mod11 stv),1,Insufficient funds,12
+
+25,Error (mod11 stv),1,Other reason,1
+
+26,Error (mod12),1,Failed,142
+
+27,Error (mod12 stv),1,Failed,985
+
+28,Error (mod12 stv),1,Insufficient funds,26
+
+29,Error (mod13),1,Insufficient funds,20
+
+30,Error (mod13 stv),1,Insufficient funds,467
+
+31,Error (mod14),1,Insufficient funds,25
+
+32,Error (mod14 stv),1,Insufficient funds,170
+
+33,Error (mod17),1,Insufficient funds,26
+
+34,Error (mod17 stv),1,Insufficient funds,412
+
+35,Error (mod19),1,Insufficient funds,9
+
+36,Error (mod19),1,Other reason,2
+
+37,Error (mod19 stv),1,Insufficient funds,105
+
+38,Error (mod19 stv),1,Other reason,2
+
+39,Error (mod20 stv),1,Failed,29
+
+40,Error (mod20 stv),1,Insufficient funds,1
+
+41,Error (mod20 stv),1,Other reason,1
+
+42,Error (mod24),1,Failed,2
+
+43,Error (mod24 stv),1,Failed,9
+
+
+ 
+Manual
+
+31,Cancel (mmops),1,Canceled by customer,172
+
+32,Cancel (mmops),1,Duplicate,1
+
+33,Cancel (custom),1,Canceled by customer,5
+
+34,Error (mmops),1,Other reason,1
+
+
+ 
